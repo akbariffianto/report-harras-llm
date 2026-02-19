@@ -121,11 +121,11 @@ Isi dengan konfigurasi berikut:
 GOOGLE_API_KEY=paste_your_api_key_here
 
 # Database Configuration
-DB_USER=anything_but_revisi
-DB_PASS==EEnP8ky8RR-JXA9#d35[78juU2th@XH
-DB_HOST=103.185.52.138
-DB_PORT=1185
-DB_NAME=anything_but_revisi
+DB_USER=-
+DB_PASS==-
+DB_HOST=-
+DB_PORT=-
+DB_NAME=-
 ```
 
 **⚠️ PENTING:**
